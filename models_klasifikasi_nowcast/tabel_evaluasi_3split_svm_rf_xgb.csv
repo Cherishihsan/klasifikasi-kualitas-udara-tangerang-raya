@@ -1,0 +1,10 @@
+Skenario Split,Model,Accuracy (%),Precision (%),Recall (%),F1-Score (%)
+Split 70:30,SVM (RBF),77.29,77.21,77.29,77.22
+Split 70:30,Random Forest,78.17,78.26,78.17,78.04
+Split 70:30,XGBoost,78.67,78.59,78.67,78.47
+Split 80:20,SVM (RBF),79.84,79.87,79.84,79.83
+Split 80:20,Random Forest,80.35,80.71,80.35,79.97
+Split 80:20,XGBoost,80.47,80.81,80.47,80.1
+Split 90:10,SVM (RBF),82.35,82.69,82.35,82.41
+Split 90:10,Random Forest,82.3,82.51,82.3,82.12
+Split 90:10,XGBoost,81.27,81.56,81.27,81.16
